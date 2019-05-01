@@ -2,7 +2,8 @@
 
 ## Set the Main Color
 ![Main_color](https://user-images.githubusercontent.com/32475781/57012873-86b30a80-6c43-11e9-8c75-373bec8497a6.PNG)
-#7FC5B2
+
+Main Color : #7FC5B2 / #FC9CA1 / #DAD8A5
 
 ## Loading screen design
 ![Loading_Screen](https://user-images.githubusercontent.com/32475781/57012790-35a31680-6c43-11e9-9621-2289fea033c4.PNG)
