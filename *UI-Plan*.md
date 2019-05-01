@@ -1,1 +1,1 @@
-[[o-k_wiki/Main.png]]
+[[o-k_wiki/Main.PNG]]
