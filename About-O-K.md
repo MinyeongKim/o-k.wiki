@@ -8,17 +8,19 @@ You can see the clothes at a glance.
 
 
 ## Closet
+<b>You can register the clothes you have by entering the information such as picture of clothes, the material of the clothes, and the thickness.</b>
+
 1. Add clothes that you have
 2. See clothes by category
 Offered categories: All, Top, Bottom, Outer, Ect.
 
 ## Weather
+1. Turn on GPS
+2. Click on a refresh button
+3. See clothes by category
 
 ## Setting
 
-##<b>You can check your achievement rate by growth of tree or the process of organizing a tree.<b>
-- A habit what you want to make: a tree will grow from a bud to a large tree.<br>
-- A habit what we want to correct: the withered leaves on the tree will fall off.
 
 
 
