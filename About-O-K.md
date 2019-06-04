@@ -1,4 +1,4 @@
-# 1.  About 'BORAM'
+# 1.  About 'O-K'
 
 ***
 You can see the clothes at a glance.
